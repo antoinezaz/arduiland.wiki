@@ -22,8 +22,8 @@ void loop() {
 
 Make two traffic lights with six LEDs (red, orange and green) on the breadboard:
 
-<img>  
-<video>
+<img src="https://github.com/antoinezaz/arduiland/blob/master/medias/IMG_20160426_151448.jpg" width="360"/>    
+([See the mp4 video](https://github.com/antoinezaz/arduiland/blob/master/medias/VID_20160426_124019.mp4))
 
 #### Brightness fade (<a href="https://github.com/antoinezaz/arduiland/blob/master/brigthness/fadeLED">FadeLED</a>):
 
