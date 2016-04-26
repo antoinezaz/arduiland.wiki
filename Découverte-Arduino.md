@@ -5,4 +5,4 @@
 * LED
 * Resistance
 
-## Feux tricolore
+## Feux tricolores
