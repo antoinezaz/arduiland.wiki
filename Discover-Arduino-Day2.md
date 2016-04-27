@@ -18,3 +18,9 @@ void blink() {
 In method loop, write on the digit led to turn on or off the LED:
 
 ` digitalWrite(led, state);`
+
+### Processing
+
+Write an arduino program with Java.
+Use the processing IDE, and download arduino and ... library.
+
