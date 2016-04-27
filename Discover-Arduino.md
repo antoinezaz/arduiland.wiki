@@ -1,4 +1,4 @@
-## Arduiland
+## Discover Arduino
 
 **Material needed:**  
 * Arduino card (UNO model)
