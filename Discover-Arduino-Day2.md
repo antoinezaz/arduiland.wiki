@@ -31,7 +31,7 @@ you can check the usb list with:
 
 `println(Arduino.list()); `
 
-The method draw corresponding to the method loop in arduino. So now, we can turn on and turn off the LED:
+The method draw corresponding to the method loop in arduino. So now, we can turn on and turn off the LED*:
 
 ```
 void draw() {
@@ -41,3 +41,5 @@ void draw() {
   delay(1000);
 }
 ```
+
+*Don't forget to set the pinMode to output in the setup `arduino.pinMode(13, Arduino.OUTPUT);`
