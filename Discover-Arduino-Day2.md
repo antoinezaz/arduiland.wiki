@@ -51,11 +51,11 @@ This practice show who to display message on a display letter by letter.
 
 In the setup, we have to the following monMode : 
 
-...
+````
   pinMode(SER_PIN, OUTPUT);
   pinMode(RCLK_PIN, OUTPUT);
   pinMode(SRCLK_PIN, OUTPUT);
-...
+````
 
 then call two méthode : 
 * clearRegisters() : clear the information to display
@@ -63,11 +63,13 @@ then call two méthode :
 
 Detail of clearRegisters : 
 
+````
 void clearRegisters() {
   for (int i = numbOfRegisterPins - 1; i >= 0; i--) {
     registers[i] = LOW;
   }
 }
+````
 
 Detail of writeRegister : 
 
