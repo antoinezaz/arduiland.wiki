@@ -46,3 +46,45 @@ void draw() {
 
 ### Cubic Leds ([cubic](https://github.com/antoinezaz/arduiland/blob/master/cubic/cubic.ino))
 
+This practice show who to display message on a display letter by letter.
+
+In the setup, we have to the following monMode : 
+
+...
+  pinMode(SER_PIN, OUTPUT);
+  pinMode(RCLK_PIN, OUTPUT);
+  pinMode(SRCLK_PIN, OUTPUT);
+...
+
+then call two méthode : 
+* clearRegisters() : clear the information to display
+* writeRegisters() : Allow to display the information
+
+Detail of clearRegisters : 
+
+void clearRegisters() {
+  for (int i = numbOfRegisterPins - 1; i >= 0; i--) {
+    registers[i] = LOW;
+  }
+}
+
+Detail of writeRegister : 
+
+void writeRegisters() {
+  digitalWrite(RCLK_PIN, LOW);
+  for (int i = numbOfRegisterPins - 1; i >= 0; i--) {
+    digitalWrite(SRCLK_PIN, LOW);
+    int val = registers[i];
+    digitalWrite(SER_PIN, val);
+    digitalWrite(SRCLK_PIN, HIGH);
+  }
+  digitalWrite(RCLK_PIN, HIGH);
+}
+
+In the function loop, we have to in first initialize each LED of the display like this:
+
+...
+setRegisterPin(numberOfLed, LOW);
+...
+
+Then we can set each led to write message with letters.
