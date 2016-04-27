@@ -71,7 +71,7 @@ void clearRegisters() {
 
 Detail of writeRegister : 
 
-...
+````
 void writeRegisters() {
   digitalWrite(RCLK_PIN, LOW);
   for (int i = numbOfRegisterPins - 1; i >= 0; i--) {
@@ -82,7 +82,7 @@ void writeRegisters() {
   }
   digitalWrite(RCLK_PIN, HIGH);
 }
-...
+````
 
 In the function loop, we have to in first initialize each LED of the display like this:
 
