@@ -1,6 +1,6 @@
 ## Discover Arduino Day 2
 
-### Interuptor Button [blink](https://github.com/antoinezaz/arduiland/blob/master/blink/blink.ino)
+### Interuptor Button ([blink](https://github.com/antoinezaz/arduiland/blob/master/blink/blink.ino))
 
 When the button is pushed, turn on or off the LED, using the method attachInterrupt to catch the pressed button.
 
@@ -19,7 +19,7 @@ In method loop, write on the digit led to turn on or off the LED:
 
 ` digitalWrite(led, state);`
 
-### Processing [processing](https://github.com/antoinezaz/arduiland/blob/master/processing/processing.pde)
+### Processing ([processing](https://github.com/antoinezaz/arduiland/blob/master/processing/processing.pde))
 
 Write an arduino program with Java.
 Use the processing IDE, and download arduino and ... library.
