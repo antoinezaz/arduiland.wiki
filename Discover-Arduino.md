@@ -1,4 +1,4 @@
-## Discover Arduino
+## Discover Arduino (day 1)
 
 **Material needed:**  
 * Arduino card (UNO model)
