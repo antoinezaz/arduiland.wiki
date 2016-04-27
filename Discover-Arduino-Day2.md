@@ -42,4 +42,6 @@ void draw() {
 }
 ```
 
-*Don't forget to set the pinMode to output in the setup `arduino.pinMode(13, Arduino.OUTPUT);`
+*Don't forget to set the pinMode to output in the setup `arduino.pinMode(13, Arduino.OUTPUT);
+
+### Cubic Leds ([cubic](https://github.com/antoinezaz/arduiland/blob/master/cubic/cubic.ino))
