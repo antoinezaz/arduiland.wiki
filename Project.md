@@ -75,3 +75,5 @@ We use command curl to send the new data:
 comand = '{"celcius":"'str(tmp)'","isMotorActived":"'str(hum )'","humidity":"'str(mot)'"}'
 os.system('curl -i -X POST -H "Content-Type:application/json" -d '+comand+' https://api.mlab.com/api/1/databases/arduiland/collections/Temperature?apiKey=e16CW-yUW4cxtREIjflDYuVWANP6V70W')
 ```
+
+## Communication Raspberry to Arduino with i2c bus
