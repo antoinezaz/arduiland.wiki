@@ -51,3 +51,12 @@ Call<JSONObject> call = temperatureService.registerUser(TemperatureService.API_K
                         }
 
 ```
+
+In the main activity, every 5 second, we get the new temperature data to set the graphic.
+
+```
+    @POST("Setting")
+    Call<JSONObject> registerUser(@Query("apiKey") String apiKey, @Body Setting max_temp);
+```
+
+[show the main activity](https://github.com/antoinezaz/arduiland/blob/master/project/VentiloMolo/app/src/main/java/com/cassone/devmalin/ventilomolo/MainActivity.java)
