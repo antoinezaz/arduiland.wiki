@@ -65,7 +65,7 @@ In the main activity, every 5 second, we get the new temperature data to set the
 ## Communication Raspberry to Server
 We use the requests library python to get the setting
 ```
-        req = requests.get("https://api.mlab.com/api/1/databases/arduiland/collections/Setting/5723140afca0fd7cf0f2736c?apiKey=e16CW-yUW4cxtREIjflDYuVWANP6V70W
+        req = requests.get("https://api.mlab.com/api/1/databases/arduiland/collections/Setting/5723140afca0fd7cf0f2736c?apiKey=e16CW-yUW4cxtREIjflDYuVWANP6V70W")
         body = json.loads(req.text)
         setTemperatureLimit(body["max_temp"])
 ```
