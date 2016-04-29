@@ -77,3 +77,16 @@ os.system('curl -i -X POST -H "Content-Type:application/json" -d '+comand+' http
 ```
 
 ## Communication Raspberry to Arduino with i2c bus
+
+The raspberry is the master and the Arduino is the slave.
+
+For the raspberry, we use a python script with smbus library
+To read data from Arduino, we use:
+```
+bus.read_byte_data(address_datas, {int})
+```
+
+To write data to the Arduino we use:
+```
+bus.write_byte(address_datas, {int})
+```
