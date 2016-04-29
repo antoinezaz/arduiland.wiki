@@ -27,5 +27,24 @@ To set the temperature limit:
 Call<JSONObject> registerUser(@Query("apiKey") String apiKey, @Body Setting max_temp);
 ```
 
+Show register activity
 
+```
+Call<JSONObject> call = temperatureService.registerUser(TemperatureService.API_KEY, setting);
+                    call.enqueue(new Callback<JSONObject>() {
+                        @Override
+                        public void onResponse(Call<JSONObject> call, Response<JSONObject> response) {
+                            if (!response.isSuccess()) {
+                                Log.d("Register", "error");
+                            } else {
+                                Log.d("Register", "success");
+                                startActivity(new Intent(RegisterActivity.this, MainActivity.class));
+                            }
+                        }
 
+                        @Override
+                        public void onFailure(Call<JSONObject> call, Throwable t) {
+                            Log.d("Register", "Failure" + t.toString());
+                        }
+
+```
