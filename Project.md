@@ -17,6 +17,9 @@ The second collection is used to create a new Temperature object, which contains
 * boolean to know if the fan is actived
 * humidity in percent
 
+
+## Mobile Application
+
 To communicate with the server, we implement the retrofit library in the mobile application.
 
 To set the temperature limit:
