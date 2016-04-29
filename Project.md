@@ -20,8 +20,12 @@ The second collection is used to create a new Temperature object, which contains
 To communicate with the server, we implement the retrofit library in the mobile application.
 
 To set the temperature limit:
+[Show the interface class](https://github.com/antoinezaz/arduiland/blob/master/project/VentiloMolo/app/src/main/java/com/cassone/devmalin/ventilomolo/TemperatureService.java)
 
 ```
 @POST("Setting")
 Call<JSONObject> registerUser(@Query("apiKey") String apiKey, @Body Setting max_temp);
 ```
+
+
+
