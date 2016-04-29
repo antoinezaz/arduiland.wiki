@@ -92,3 +92,28 @@ bus.write_byte(address_datas, {int})
 ```
 
 [show python script](https://github.com/antoinezaz/arduiland/blob/master/project/i2cbus.py)
+
+For the arduino, we use the Wire library
+
+To receive data from Raspberry, we use:
+```
+ Wire.onReceive(receiveData);
+```
+
+To reply to the request, we use:
+```
+Wire.onRequest(sendData);
+```
+
+receiveData and sendData are functions.
+
+In the receiveData function, we read the data from Raspberry:
+```
+dataReceived = Wire.read();
+```
+
+In the sendData we write data to send to Raspberry:
+```
+Wire.write((byte) dataResponse);
+```
+
