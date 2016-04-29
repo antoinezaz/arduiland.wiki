@@ -90,3 +90,5 @@ To write data to the Arduino we use:
 ```
 bus.write_byte(address_datas, {int})
 ```
+
+[show python script](https://github.com/antoinezaz/arduiland/blob/master/project/i2cbus.py)
