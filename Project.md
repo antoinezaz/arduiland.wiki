@@ -21,7 +21,7 @@ To communicate with the server, we implement the retrofit library in the mobile 
 
 To set the temperature limit:
 
-`
+```
 @POST("Setting")
 Call<JSONObject> registerUser(@Query("apiKey") String apiKey, @Body Setting max_temp);
-`
+```
