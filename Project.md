@@ -27,7 +27,7 @@ To set the temperature limit:
 Call<JSONObject> registerUser(@Query("apiKey") String apiKey, @Body Setting max_temp);
 ```
 
-Show register activity
+[Show register activity](https://github.com/antoinezaz/arduiland/blob/master/project/VentiloMolo/app/src/main/java/com/cassone/devmalin/ventilomolo/RegisterActivity.java)
 
 ```
 Call<JSONObject> call = temperatureService.registerUser(TemperatureService.API_KEY, setting);
